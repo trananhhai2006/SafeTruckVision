@@ -1,4 +1,12 @@
+[![SafeTruckVision · Python · YOLOv8 · OpenCV](https://raw.githubusercontent.com/trananhhai2006/trananhhai2006/main/portfolio/SafeTruckVision.svg)](https://github.com/trananhhai2006)
+
 # (NCKH 202X) Hệ thống Cảnh báo Điểm mù cho Xe tải sử dụng Computer Vision
+
+| Tổng quan | SafeTruckVision |
+| --- | --- |
+| Kiến trúc | Dự án nghiên cứu cách phát hiện xe máy và người đi bộ trong vùng điểm mù của xe tải từ dữ liệu MAN TruckScenes. |
+| Kết quả thực nghiệm | README chưa công bố độ chính xác phát hiện hoặc độ trễ cảnh báo. |
+| Bắt đầu | Cài thư viện bằng `python -m pip install -r requirements.txt`. Kiểm tra nguồn video, trọng số trong `src/inference/run_demo.py` và vùng quan sát trong `src/configs/roi_definitions.json` trước khi chạy demo. |
 
 Đây là dự án NCKH của nhóm với mục tiêu phát hiện các đối tượng (xe máy, người đi bộ) trong vùng điểm mù của xe tải bằng YOLOv8 và bộ dữ liệu MAN TruckScenes.
 
@@ -11,6 +19,7 @@
 Dự án này sử dụng Python 3.10+.
 
 **Bước 1: cây thư mục dự án**
+```text
 SafeTruckVision/
 │
 ├── .gitignore          # File cấu hình để Git bỏ qua các thư mục
@@ -53,3 +62,4 @@ SafeTruckVision/
 │       └── train.py              # Script để bắt đầu quá trình train YOLOv8
 │
 └── venv/
+```
