@@ -1,4 +1,31 @@
-[![SafeTruckVision · Python · YOLOv8 · OpenCV](https://raw.githubusercontent.com/trananhhai2006/trananhhai2006/main/portfolio/SafeTruckVision.svg)](https://github.com/trananhhai2006)
+[![TAH · SafeTruckVision · Computer vision](https://raw.githubusercontent.com/trananhhai2006/trananhhai2006/main/assets/banners/SafeTruckVision-v3.svg)](https://github.com/trananhhai2006)
+
+## SafeTruckVision · Research prototype
+
+Detect people and motorcycles in truck blind spots. **MAN TruckScenes · ROI warning study.**
+
+### Problem and objective
+
+A detector can find an object without telling the driver whether it occupies a blind spot. The research goal is to separate those two decisions.
+
+| Project overview | Implementation |
+| --- | --- |
+| Dataset and inputs | MAN TruckScenes camera frames and projected annotations. Keep the source data local. |
+| Method and architecture | Project 3D labels into image space → train a detector → compare detections with configured regions of interest. |
+| Technology stack | YOLOv8 · OpenCV · Python |
+| Repository structure | [notebooks](notebooks) · [src/data_conversion](src/data_conversion) · [src/inference](src/inference) |
+
+### Installation and usage
+
+Install with `python -m pip install -r requirements.txt` on Python 3.10+. Check the video and weights in `src/inference/run_demo.py` before running `python src/inference/run_demo.py`.
+
+### Experimental results, limitations and next steps
+
+No verified warning latency or detection score is reported. Evaluate missed road users and false alerts by camera and lighting condition.
+
+**Author and project context** · [Tran Anh Hai](https://github.com/trananhhai2006) · Computer vision. Group project. See the original Vietnamese documentation below for scope and credits.
+
+---
 
 # (NCKH 202X) Hệ thống Cảnh báo Điểm mù cho Xe tải sử dụng Computer Vision
 
